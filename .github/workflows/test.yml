@@ -3,6 +3,7 @@ on:
   push:
     branches:
       - main 
+      - windows-arm64-ci
   pull_request:
 env:
   # Avoid noisy outputs like "tput: No value for $TERM and no -T specified"
